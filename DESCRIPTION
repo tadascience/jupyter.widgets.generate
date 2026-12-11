@@ -16,8 +16,8 @@ Imports:
     glue,
     purrr,
     rlang
-URL: https://github.com/romainfrancois/jupyter.widgets.generate
-BugReports: https://github.com/romainfrancois/jupyter.widgets.generate/issues
+URL: https://github.com/tadascience/jupyter.widgets.generate
+BugReports: https://github.com/tadascience/jupyter.widgets.generate/issues
 Depends: 
     R (>= 2.10)
 LazyData: true
